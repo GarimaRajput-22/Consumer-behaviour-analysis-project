@@ -153,8 +153,8 @@ GROUP BY subscription_status;
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/GarimaRajput-22/Consumer-behaviour-analysis-project.git
+   cd Consumer-behaviour-analysis-project
    ```
 2. **Install Python dependencies**
    ```bash
