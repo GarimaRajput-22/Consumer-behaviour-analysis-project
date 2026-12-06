@@ -77,7 +77,7 @@ FROM customer
 GROUP BY subscription_status;
 ```
 
-> 🗄️ See [`Sql_Queries.sql`](Sql_Queries.sql) for all queries.
+> 🗄️ See [`Sql_Queries.sql`](SQL_Queries.sql) for all queries.
 
 ### 3. Visualization (Power BI)
 - Connected Power BI to the cleaned data
