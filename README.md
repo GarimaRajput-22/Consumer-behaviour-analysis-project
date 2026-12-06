@@ -2,6 +2,7 @@
 
 An end-to-end analytics project that explores customer purchasing behavior, using **Python** for data cleaning and preparation, **SQL** for analysis, and **Power BI** for interactive visualization.
 
+![Dashboaord](Dashboard.png)
 ## 📖 Project Overview
 
 This project analyzes customer shopping data to understand **who is buying, what they are buying, and how much they are spending**. The goal is to turn raw transaction data into clear, actionable insights that can help a retail business improve marketing, product strategy, and customer retention.
@@ -54,7 +55,7 @@ The dashboard summarizes customer demographics, subscription behavior, category 
 df['age_group'] = pd.qcut(df['age'], q=4, labels=['Young Adult', 'Adult', 'Middle-aged', 'Senior'])
 ```
 
-> 📓 See [`notebooks/data_cleaning.ipynb`](notebooks/data_cleaning.ipynb) for the full process.
+> 📓 See [`notebooks/data_cleaning.ipynb`](python_analysis.ipynb) for the full process.
 
 ### 2. Data Analysis (SQL)
 Ran queries to answer key business questions, for example:
@@ -76,7 +77,7 @@ FROM customer
 GROUP BY subscription_status;
 ```
 
-> 🗄️ See [`sql/analysis_queries.sql`](sql/analysis_queries.sql) for all queries.
+> 🗄️ See [`Sql_Queries.sql`](Sql_Queries.sql) for all queries.
 
 ### 3. Visualization (Power BI)
 - Connected Power BI to the cleaned data
